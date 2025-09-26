@@ -1,3 +1,5 @@
+package Task1;
+
 /**
  * Hands-On Practice: If Statement
  *
@@ -20,39 +22,40 @@ public class IfStatementPractice {
         // Write an if statement to check if someone can vote (age >= 18)
         // Print "You are eligible to vote!" if condition is true
         int age = 20;
-        if (age < 18) {
+        // Your code here:
+        if (age >= 18) {
             System.out.println("You are eligible to vote!");
         }
-        // Your code here:
 
 
         // TODO 2: Password Strength
         // Write an if statement to check if password length is at least 8 characters
         // Print "Password is strong enough!" if condition is true
         String password = "mypassword123";
-        if (password.equals("mypassword123")) {
+        // Your code here:
+        if (password.length() >= 8) {
             System.out.println("Password is strong enough!");
         }
-        // Your code here:
 
 
         // TODO 3: Grade Check
         // Write an if statement to check if grade is 'A'
         // Print "Excellent grade!" if condition is true
         char grade = 'A';
-        if (grade == 'A') {
         // Your code here:
-        System.out.println("Excellent grade!");
+        if (grade == 'A') {
+            System.out.println("Excellent grade!");
         }
+
 
         // TODO 4: Number Sign
         // Write an if statement to check if a number is positive (> 0)
         // Print "Number is positive!" if condition is true
         int number = 15;
-        if (number < 10) {
+        // Your code here:
+        if (number > 0) {
             System.out.println("Number is positive!");
         }
-        // Your code here:
 
 
         // TODO 5: Temperature Check
@@ -60,6 +63,9 @@ public class IfStatementPractice {
         // Print "It's hot today!" if condition is true
         double temperature = 32.5;
         // Your code here:
+        if (temperature > 30) {
+            System.out.println("It's hot today!");
+        }
 
 
         // TODO 6: Array Length
@@ -67,6 +73,9 @@ public class IfStatementPractice {
         // Print "Array has sufficient elements!" if condition is true
         int[] numbers = {1, 2, 3, 4, 5};
         // Your code here:
+        if (numbers.length > 3) {
+            System.out.println("Array has sufficient elements!");
+        }
 
 
         // TODO 7: String Check
@@ -74,6 +83,9 @@ public class IfStatementPractice {
         // Print "Hello John!" if condition is true
         String name = "John";
         // Your code here:
+        if (name.equals("John")) {
+            System.out.println("Hello John!");
+        }
 
 
         // TODO 8: Boolean Check
@@ -81,6 +93,9 @@ public class IfStatementPractice {
         // Print "Student is active!" if condition is true
         boolean isStudentActive = true;
         // Your code here:
+        if (isStudentActive) {
+            System.out.println("Student is active!");
+        }
 
 
         // TODO 9: Score Range
@@ -88,6 +103,9 @@ public class IfStatementPractice {
         // Print "High score achieved!" if condition is true
         int score = 85;
         // Your code here:
+        if (score >= 80 && score <= 100) {
+            System.out.println("High score achieved!");
+        }
 
 
         // TODO 10: Complex Condition
@@ -97,6 +115,9 @@ public class IfStatementPractice {
         double gpa = 3.7;
         int studentAge = 22;
         // Your code here:
+        if (gpa >= 3.5 && studentAge <= 25) {
+            System.out.println("Eligible for scholarship!");
+        }
 
     }
 }
