@@ -12,7 +12,6 @@
  * 3. Compare with equivalent traditional for loops
  */
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 

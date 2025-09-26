@@ -1,5 +1,3 @@
-package Task1;
-
 /**
  * Hands-On Practice: If Statement
  *
