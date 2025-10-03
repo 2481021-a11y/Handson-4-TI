@@ -21,10 +21,9 @@ public class ElseStatementPractice {
         // Print "Adult" if true, "Minor" if false
         int age = 16;
         // Your code here:
-        if  (age >= 18) {
+        if (age >= 18) {
             System.out.println("Adult");
-        }
-        else {
+        } else {
             System.out.println("Minor");
         }
 
@@ -36,8 +35,7 @@ public class ElseStatementPractice {
         // Your code here:
         if (temperature > 25) {
             System.out.println("Hot weather");
-        }
-        else {
+        } else {
             System.out.println("Cool weather");
         }
 
@@ -49,8 +47,7 @@ public class ElseStatementPractice {
         // Your code here:
         if (password.length() >= 8) {
             System.out.println("Valid password");
-        }
-        else {
+        } else {
             System.out.println("Password too short");
         }
 
@@ -62,8 +59,7 @@ public class ElseStatementPractice {
         // Your code here:
         if (number > 0) {
             System.out.println("Positive number");
-        }
-        else {
+        } else {
             System.out.println("Non-positive number");
         }
 
@@ -73,7 +69,12 @@ public class ElseStatementPractice {
         // Print "Pass" if true, "Fail" if false
         int grade = 65;
         // Your code here:
-        if (grade >= 70) {}
+        if (grade >= 70) {
+            System.out.println("Pass");
+        } else {
+            System.out.println("Fail");
+        }
+
 
 
         // TODO 6: Array Size Check
@@ -81,6 +82,11 @@ public class ElseStatementPractice {
         // Print "Large array" if true, "Small array" if false
         String[] colors = {"red", "blue", "green"};
         // Your code here:
+        if (colors.length > 5) {
+            System.out.println("Large array");
+        } else {
+            System.out.println("Small array");
+        }
 
 
         // TODO 7: String Comparison
@@ -88,6 +94,11 @@ public class ElseStatementPractice {
         // Print "Welcome Admin!" if true, "Regular user" if false
         String name = "User";
         // Your code here:
+        if (name.equals("Admin")) {
+            System.out.println("Welcome Admin!");
+        } else {
+            System.out.println("Regular user");
+        }
 
 
         // TODO 8: Boolean Check
@@ -95,6 +106,11 @@ public class ElseStatementPractice {
         // Print "User is online" if true, "User is offline" if false
         boolean isOnline = false;
         // Your code here:
+        if (isOnline) {
+            System.out.println("User is online");
+        } else {
+            System.out.println("User is offline");
+        }
 
 
         // TODO 9: Score Category
@@ -102,6 +118,12 @@ public class ElseStatementPractice {
         // Print "Excellent" if true, "Needs improvement" if false
         int score = 75;
         // Your code here:
+        if (score >= 80) {
+            System.out.println("Excellent");
+        } else {
+            System.out.println("Needs improvement");
+        }
+
 
 
         // TODO 10: Discount Eligibility
@@ -109,6 +131,11 @@ public class ElseStatementPractice {
         // Print "Eligible for discount" if true, "No discount available" if false
         double purchaseAmount = 85.50;
         // Your code here:
+        if (purchaseAmount >= 100) {
+            System.out.println("Eligible for discount");
+        } else {
+            System.out.println("No discount available");
+        }
 
     }
 }

@@ -21,7 +21,10 @@ public class DoWhileLoopPractice {
         System.out.println("TODO 1: Count 1 to 5");
         int count = 1;
         // Your code here:
-
+        do {
+            System.out.print(count + " ");
+            count++;
+        } while (count <= 5);
 
         System.out.println();
 
@@ -31,9 +34,12 @@ public class DoWhileLoopPractice {
         System.out.println("TODO 2: Menu simulation");
         int choice = 1;
         // Your code here:
+        do {
+            System.out.println("Menu: 1. Start  2. Exit");
+            choice = 2; // langsung pilih Exit
+        } while (choice != 2);
 
-
-        System.out.println();
+        System.out.println("Exited menu.\n");
 
         // TODO 3: Input Validation Simulation
         // Write a do-while loop to simulate input validation
@@ -42,7 +48,12 @@ public class DoWhileLoopPractice {
         int inputValue = -1; // Start with invalid
         int attempts = 0;
         // Your code here (validate inputValue should be between 1-10):
-
+        do {
+            attempts++;
+            System.out.println("Attempt " + attempts + ": Invalid input = " + inputValue);
+            // Simulasikan memperbaiki input
+            inputValue = 7;
+        } while (inputValue < 1 || inputValue > 10);
 
         System.out.println("Valid input accepted: " + inputValue);
         System.out.println();
@@ -52,7 +63,9 @@ public class DoWhileLoopPractice {
         System.out.println("TODO 4: Executes even when condition is false");
         boolean condition = false;
         // Your code here:
-
+        do {
+            System.out.println("This runs at least once!");
+        } while (condition);
 
         System.out.println();
 
@@ -64,7 +77,11 @@ public class DoWhileLoopPractice {
         int index = 0;
         int sum = 0;
         // Your code here:
-
+        do {
+            if (numbers[index] == 0) break;
+            sum += numbers[index];
+            index++;
+        } while (index < numbers.length);
 
         System.out.println("Sum until zero: " + sum);
         System.out.println();
@@ -75,7 +92,11 @@ public class DoWhileLoopPractice {
         int number = 12345;
         int reversed = 0;
         // Your code here:
-
+        do {
+            int digit = number % 10;
+            reversed = reversed * 10 + digit;
+            number /= 10;
+        } while (number > 0);
 
         System.out.println("Reversed: " + reversed);
         System.out.println();
@@ -87,7 +108,12 @@ public class DoWhileLoopPractice {
         int charIndex = 0;
         char target = 'a';
         // Your code here:
-
+        do {
+            if (text.charAt(charIndex) == target) {
+                break;
+            }
+            charIndex++;
+        } while (charIndex < text.length());
 
         System.out.println("Found 'a' at index: " + charIndex);
         System.out.println();
@@ -97,7 +123,10 @@ public class DoWhileLoopPractice {
         System.out.println("TODO 8: Countdown timer");
         int timer = 5;
         // Your code here:
-
+        do {
+            System.out.println(timer);
+            timer--;
+        } while (timer > 0);
 
         System.out.println("Go!");
         System.out.println();
@@ -110,7 +139,21 @@ public class DoWhileLoopPractice {
         int attemptCount = 0;
         int maxAttempts = 3;
         // Your code here:
+        do {
+            attemptCount++;
+            System.out.println("Attempt " + attemptCount + ": entered '" + enteredPassword + "'");
+            if (!enteredPassword.equals(correctPassword)) {
+                if (attemptCount < maxAttempts) {
+                    enteredPassword = "secret123"; // perbaiki password di percobaan berikut
+                }
+            }
+        } while (!enteredPassword.equals(correctPassword) && attemptCount < maxAttempts);
 
+        if (enteredPassword.equals(correctPassword)) {
+            System.out.println("Access granted!");
+        } else {
+            System.out.println("Access denied! Too many attempts.");
+        }
 
         System.out.println();
 
@@ -121,7 +164,10 @@ public class DoWhileLoopPractice {
         int currentLevel = 1;
         int targetLevel = 5;
         // Your code here:
-
+        do {
+            System.out.println("Completed level " + currentLevel);
+            currentLevel++;
+        } while (currentLevel <= targetLevel);
 
         System.out.println("All levels completed!");
 

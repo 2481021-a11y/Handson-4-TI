@@ -12,6 +12,7 @@
  * 3. Compare with equivalent traditional for loops
  */
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
@@ -24,18 +25,22 @@ public class ForEachLoopPractice {
         System.out.println("TODO 1: Print array numbers");
         int[] numbers = {10, 20, 30, 40, 50};
         // Your code here:
+        for (int num : numbers) {
+            System.out.print(num + " ");
+        }
 
-
-        System.out.println();
+        System.out.println("\n");
 
         // TODO 2: String Array
         // Write a for-each loop to print all fruits
         System.out.println("TODO 2: Print all fruits");
         String[] fruits = {"Apple", "Banana", "Cherry", "Date", "Elderberry"};
         // Your code here:
+        for (String fruit : fruits) {
+            System.out.print(fruit + " ");
+        }
 
-
-        System.out.println();
+        System.out.println("\n");
 
         // TODO 3: Calculate Sum
         // Write a for-each loop to calculate sum of all values
@@ -43,7 +48,9 @@ public class ForEachLoopPractice {
         int[] values = {15, 25, 35, 45, 55};
         int sum = 0;
         // Your code here:
-
+        for (int val : values) {
+            sum += val;
+        }
 
         System.out.println("Sum: " + sum);
         System.out.println();
@@ -54,7 +61,11 @@ public class ForEachLoopPractice {
         int[] data = {23, 67, 45, 89, 12, 78, 34};
         int max = data[0]; // Initialize with first element
         // Your code here:
-
+        for (int val : data) {
+            if (val > max) {
+                max = val;
+            }
+        }
 
         System.out.println("Maximum: " + max);
         System.out.println();
@@ -65,7 +76,11 @@ public class ForEachLoopPractice {
         String[] words = {"Java", "Programming", "Loop", "Enhanced", "Iteration"};
         int longStringCount = 0;
         // Your code here:
-
+        for (String word : words) {
+            if (word.length() > 5) {
+                longStringCount++;
+            }
+        }
 
         System.out.println("Strings longer than 5 chars: " + longStringCount);
         System.out.println();
@@ -75,16 +90,20 @@ public class ForEachLoopPractice {
         System.out.println("TODO 6: Print doubled numbers");
         int[] original = {1, 2, 3, 4, 5};
         // Your code here:
+        for (int num : original) {
+            System.out.print((num * 2) + " ");
+        }
 
-
-        System.out.println();
+        System.out.println("\n");
 
         // TODO 7: Character Array
         // Write a for-each loop to print each character with its ASCII value
         System.out.println("TODO 7: Print characters with ASCII");
         char[] letters = {'A', 'B', 'C', 'D', 'E'};
         // Your code here:
-
+        for (char c : letters) {
+            System.out.println(c + " -> " + (int) c);
+        }
 
         System.out.println();
 
@@ -94,7 +113,11 @@ public class ForEachLoopPractice {
         boolean[] flags = {true, false, true, true, false, true};
         int trueCount = 0;
         // Your code here:
-
+        for (boolean flag : flags) {
+            if (flag) {
+                trueCount++;
+            }
+        }
 
         System.out.println("True count: " + trueCount);
         System.out.println();
@@ -104,18 +127,22 @@ public class ForEachLoopPractice {
         System.out.println("TODO 9: Print ArrayList colors");
         List<String> colors = Arrays.asList("Red", "Green", "Blue", "Yellow", "Purple");
         // Your code here:
+        for (String color : colors) {
+            System.out.print(color + " ");
+        }
 
-
-        System.out.println();
+        System.out.println("\n");
 
         // TODO 10: String Processing
         // Write a for-each loop to print each word in uppercase
         System.out.println("TODO 10: Print words in uppercase");
         String[] sentences = {"hello", "world", "java", "programming"};
         // Your code here:
+        for (String s : sentences) {
+            System.out.print(s.toUpperCase() + " ");
+        }
 
-
-        System.out.println();
+        System.out.println("\n");
 
         // TODO 11: Search in Array
         // Write a for-each loop to check if "Java" exists in the array
@@ -123,7 +150,12 @@ public class ForEachLoopPractice {
         String[] languages = {"Python", "Java", "C++", "JavaScript", "Go"};
         boolean found = false;
         // Your code here:
-
+        for (String lang : languages) {
+            if (lang.equals("Java")) {
+                found = true;
+                break;
+            }
+        }
 
         System.out.println("Java found: " + found);
         System.out.println();
@@ -134,7 +166,9 @@ public class ForEachLoopPractice {
         double[] scores = {85.5, 92.0, 78.5, 96.0, 87.5};
         double total = 0.0;
         // Your code here:
-
+        for (double score : scores) {
+            total += score;
+        }
 
         double average = total / scores.length;
         System.out.println("Average score: " + average);
@@ -145,7 +179,12 @@ public class ForEachLoopPractice {
         System.out.println("TODO 13: Print 2D array");
         int[][] matrix = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
         // Your code here:
-
+        for (int[] row : matrix) {
+            for (int col : row) {
+                System.out.print(col + " ");
+            }
+            System.out.println();
+        }
 
         System.out.println();
 
@@ -155,7 +194,11 @@ public class ForEachLoopPractice {
         int[] mixedNumbers = {12, 15, 18, 21, 24, 27, 30};
         int evenCount = 0;
         // Your code here:
-
+        for (int num : mixedNumbers) {
+            if (num % 2 == 0) {
+                evenCount++;
+            }
+        }
 
         System.out.println("Even numbers count: " + evenCount);
 
